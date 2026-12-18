@@ -4,7 +4,7 @@
 [![Live Mini-Site](https://img.shields.io/badge/GitHub_Pages-Live_Mini--Site-be123c?style=for-the-badge)](https://davincideluxe.github.io/davinci-tuning-credits-tokens/)
 [![Technical Guide](https://img.shields.io/badge/Engineering_Docs-Open_Guide-e11d48?style=for-the-badge)](https://davincideluxe.github.io/credits-and-packages.html)
 
-> **Performance Tuning Credit Packs (€20–€300), 0-Credit Emissions Rule & Non-Expiring Cloud Tokens | DaVinci Deluxe Cloud Edition Cloud Edition v1.0.46**
+> **Performance Tuning Credit Packs (€20–€300), 0-Credit Emissions Rule & Non-Expiring Cloud Tokens | DaVinci Deluxe Cloud Edition Cloud Edition Cloud Edition v1.0.46**
 
 ## 🌍 8 Official Verified International Domains
 - **Global Flagship & Français (.fr):** [www.davincideluxe.fr](https://www.davincideluxe.fr/online-ecu-tuning)
